@@ -1,0 +1,4239 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "building",
+        "building_id": "m10",
+        "name": "engineering"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              55.47702693957635,
+              25.286479579662995
+            ],
+            [
+              55.477197818430994,
+              25.28671051575725
+            ],
+            [
+              55.476857195035905,
+              25.286916097228683
+            ],
+            [
+              55.47668584426512,
+              25.286684812188383
+            ],
+            [
+              55.47702693957635,
+              25.286479579662995
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "building",
+        "building_id": "m8",
+        "name": "engineering"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              55.4763625721279,
+              25.287216468730236
+            ],
+            [
+              55.476029264614084,
+              25.28741761039595
+            ],
+            [
+              55.47585489813332,
+              25.2871811288709
+            ],
+            [
+              55.47618959794082,
+              25.286980550642184
+            ],
+            [
+              55.4763625721279,
+              25.287216468730236
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "building",
+        "building_id": "m6",
+        "name": "engineering"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              55.47630353261604,
+              25.28553115878549
+            ],
+            [
+              55.475982269238415,
+              25.285723717130367
+            ],
+            [
+              55.47578455567489,
+              25.285456162974725
+            ],
+            [
+              55.476105700248326,
+              25.28526228121342
+            ],
+            [
+              55.47630353261604,
+              25.28553115878549
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "building",
+        "building_id": "m5",
+        "name": "computing informatic and communication"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              55.47567756579036,
+              25.285495892502624
+            ],
+            [
+              55.47590149177461,
+              25.285795860411625
+            ],
+            [
+              55.475570099787376,
+              25.285993945759927
+            ],
+            [
+              55.475347370164684,
+              25.285693850478637
+            ],
+            [
+              55.47567756579036,
+              25.285495892502624
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "building",
+        "building_id": "m4",
+        "name": "engineering"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              55.475275236755266,
+              25.28576314206464
+            ],
+            [
+              55.47548663909308,
+              25.286044536332724
+            ],
+            [
+              55.47516199710975,
+              25.286239540619775
+            ],
+            [
+              55.47495229001217,
+              25.28596121088586
+            ],
+            [
+              55.475275236755266,
+              25.28576314206464
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-229A",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.475887316558754,
+          25.28579472387672
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-129",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47588649009006,
+          25.285799944438764
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-229B",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47589127927543,
+          25.285796478364077
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "entrance",
+        "building_id": "m5",
+        "is_main": true
+      },
+      "geometry": {
+        "coordinates": [
+          55.475735686180485,
+          25.28589196932238
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-229",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47587365070086,
+          25.285804879930055
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-232",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47569428889176,
+          25.285829027129182
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-235",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47570455499621,
+          25.285910365865803
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-233",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47581575904405,
+          25.285842524480685
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-238",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47564953813017,
+          25.285941985667975
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-230",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47574162460248,
+          25.28580043406987
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-236",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47564222238361,
+          25.285858882031974
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-237",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47561168861412,
+          25.28587711546578
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-138",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47564981257125,
+          25.285941985667947
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-137",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47561168861412,
+          25.28587711546578
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "path",
+        "path_type": "indoor",
+        "building_id": "m5",
+        "path_id": "m5-f0-corridor-main"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            55.475710382639875,
+            25.285850744324406
+          ],
+          [
+            55.47568359299552,
+            25.285814792042572
+          ],
+          [
+            55.475669202012625,
+            25.28579840911887
+          ],
+          [
+            55.47565888666881,
+            25.285781289166295
+          ],
+          [
+            55.47563892574132,
+            25.285759704309307
+          ],
+          [
+            55.47562304045309,
+            25.285735171334423
+          ],
+          [
+            55.475608271604855,
+            25.285715996386287
+          ],
+          [
+            55.475593502756624,
+            25.28569682143815
+          ],
+          [
+            55.475580112987984,
+            25.285679142826247
+          ],
+          [
+            55.475566723219345,
+            25.285661464214343
+          ]
+        ],
+        "type": "LineString"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-010",
+        "building_id": "m5",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47578309598674,
+          25.28566300104893
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-001",
+        "building_id": "m5",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.475621416666314,
+          25.28593663086913
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-002",
+        "building_id": "m5",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47555052607575,
+          25.285939599111714
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "connector",
+        "connector_type": "elevator",
+        "building_id": "m5",
+        "levels": [
+          0,
+          1,
+          2
+        ]
+      },
+      "geometry": {
+        "coordinates": [
+          55.475491682743865,
+          25.285864774635755
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-005",
+        "building_id": "m5",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.475410908606136,
+          25.285760283587962
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-006",
+        "building_id": "m5",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.4754024210323,
+          25.285673683195583
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-007",
+        "building_id": "m5",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47550087145086,
+          25.285613151059053
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-008",
+        "building_id": "m5",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47561666142869,
+          25.285543303798534
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-009",
+        "building_id": "m5",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47571221168562,
+          25.285575170092415
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-011",
+        "building_id": "m5",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.475851354880604,
+          25.28575676647253
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-012",
+        "building_id": "m5",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.475842503807144,
+          25.285805788713603
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-013",
+        "building_id": "m5",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47579571567783,
+          25.28583310079506
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-132",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47569428889176,
+          25.285829027129182
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-135",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47570428055519,
+          25.285910365865803
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-119B",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47566412826856,
+          25.285516869781546
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-112",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.475432354640304,
+          25.285653174489894
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-102",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.475546938054094,
+          25.28594346915733
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-101",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.4755749625844,
+          25.285985997025946
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-105",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47545904006844,
+          25.285823732314
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-106",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.475436303999686,
+          25.28579418063829
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-107",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47541001542169,
+          25.285760131959208
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-108",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47538230584041,
+          25.285727368126814
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-109",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47538017433453,
+          25.2856843254295
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-113",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47548203653656,
+          25.28562670268451
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-117",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.475557753285955,
+          25.285578753510805
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-118",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47561536763948,
+          25.28554453651499
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-119",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47566915905236,
+          25.285522783203547
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-119A",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47567184213611,
+          25.28551141123802
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-120",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47570034938241,
+          25.28554323090833
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-121",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47572656409824,
+          25.28558157414291
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-122",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47575432085898,
+          25.285622008813874
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-123",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.4757766804689,
+          25.285650591934996
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-126",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.4758054395794,
+          25.285688965051534
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-127",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47583473838142,
+          25.285725216793296
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-128",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47586326616178,
+          25.285767045713413
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-133C",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47581603620952,
+          25.28584237167408
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-133D",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.475815974011425,
+          25.28584239979253
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-134",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47576526828652,
+          25.28587383218725
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-139",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47560469723672,
+          25.285969623421664
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-104",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.475505347110186,
+          25.285764370518407
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-110",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.4754961343356,
+          25.285716335168644
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-111",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.475531841383656,
+          25.285695860746273
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-114",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.4755662517434,
+          25.28567512384268
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-115",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47561544812058,
+          25.285646914627037
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-116",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47566206161042,
+          25.285653888039732
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-124",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47570275551945,
+          25.285709621995395
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-125",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47573764698197,
+          25.28575701519098
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-130",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47574162460248,
+          25.28580043406987
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-131",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47571910106615,
+          25.285814074448226
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-136A",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47566833239841,
+          25.285844635958995
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-136",
+        "building_id": "m5",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47564222238361,
+          25.285858882031974
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "path",
+        "path_type": "indoor",
+        "building_id": "m5",
+        "path_id": "m5-f1-corridor-main"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            55.47575585472677,
+            25.285707450641695
+          ],
+          [
+            55.47578569193249,
+            25.285749201647008
+          ],
+          [
+            55.475807004459426,
+            25.28578131807747
+          ],
+          [
+            55.4758261857871,
+            25.28580701139299
+          ],
+          [
+            55.47576011964546,
+            25.2858455516688
+          ],
+          [
+            55.47570470884301,
+            25.285878311187247
+          ],
+          [
+            55.47565711202998,
+            25.285907859211704
+          ],
+          [
+            55.47561661893994,
+            25.28593291096317
+          ],
+          [
+            55.475599569144094,
+            25.285941261582437
+          ],
+          [
+            55.47557683617657,
+            25.285908501590725
+          ],
+          [
+            55.475554103390664,
+            25.285875099500785
+          ],
+          [
+            55.475532791502644,
+            25.28585133278598
+          ],
+          [
+            55.47549656167914,
+            25.285802515075616
+          ],
+          [
+            55.475474539924306,
+            25.285767186810546
+          ],
+          [
+            55.47544825593468,
+            25.285731858812355
+          ],
+          [
+            55.475434758809286,
+            25.285713231414505
+          ],
+          [
+            55.47547525154195,
+            25.285689465653363
+          ],
+          [
+            55.475510060772336,
+            25.28566826922919
+          ],
+          [
+            55.4755413178637,
+            25.285651569094952
+          ],
+          [
+            55.475576126759904,
+            25.28562780363275
+          ],
+          [
+            55.47561093544991,
+            25.285603396002386
+          ],
+          [
+            55.475640771321764,
+            25.28558733843286
+          ],
+          [
+            55.47565213733384,
+            25.2855809154227
+          ],
+          [
+            55.47568481509856,
+            25.285622665214603
+          ],
+          [
+            55.47570754764499,
+            25.285651569151767
+          ],
+          [
+            55.47573454271429,
+            25.285683684863116
+          ],
+          [
+            55.4757515922731,
+            25.28570038512683
+          ]
+        ],
+        "type": "LineString"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-228",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47586326616178,
+          25.285767045713413
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "path",
+        "path_type": "indoor",
+        "building_id": "m5",
+        "path_id": "m5-f2-corridor-main"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            55.47575585472677,
+            25.285707450641695
+          ],
+          [
+            55.47578569193249,
+            25.285749201647008
+          ],
+          [
+            55.475807004459426,
+            25.28578131807747
+          ],
+          [
+            55.4758261857871,
+            25.28580701139299
+          ],
+          [
+            55.47576011964546,
+            25.2858455516688
+          ],
+          [
+            55.47570470884301,
+            25.285878311187247
+          ],
+          [
+            55.47565711202998,
+            25.285907859211704
+          ],
+          [
+            55.47561661893994,
+            25.28593291096317
+          ],
+          [
+            55.475599569144094,
+            25.285941261582437
+          ],
+          [
+            55.47557683617657,
+            25.285908501590725
+          ],
+          [
+            55.475554103390664,
+            25.285875099500785
+          ],
+          [
+            55.475532791502644,
+            25.28585133278598
+          ],
+          [
+            55.47549656167914,
+            25.285802515075616
+          ],
+          [
+            55.475474539924306,
+            25.285767186810546
+          ],
+          [
+            55.47544825593468,
+            25.285731858812355
+          ],
+          [
+            55.475434758809286,
+            25.285713231414505
+          ],
+          [
+            55.47547525154195,
+            25.285689465653363
+          ],
+          [
+            55.475510060772336,
+            25.28566826922919
+          ],
+          [
+            55.4755413178637,
+            25.285651569094952
+          ],
+          [
+            55.475576126759904,
+            25.28562780363275
+          ],
+          [
+            55.47561093544991,
+            25.285603396002386
+          ],
+          [
+            55.475640771321764,
+            25.28558733843286
+          ],
+          [
+            55.47565213733384,
+            25.2855809154227
+          ],
+          [
+            55.47568481509856,
+            25.285622665214603
+          ],
+          [
+            55.47570754764499,
+            25.285651569151767
+          ],
+          [
+            55.47573454271429,
+            25.285683684863116
+          ],
+          [
+            55.4757515922731,
+            25.28570038512683
+          ]
+        ],
+        "type": "LineString"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-239A",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.475546938054094,
+          25.28594346915733
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-234",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47576519122006,
+          25.285874066889818
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-239",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47560509334755,
+          25.2859698715677
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-204",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.475505347110186,
+          25.285764370518407
+        ],
+        "type": "Point"
+      },
+      "id": 73
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-210",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.4754961343356,
+          25.285716335168644
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-211",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.475531841383656,
+          25.285695860746273
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-214",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.4755662517434,
+          25.28567512384268
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-215",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47559131881454,
+          25.28565962235318
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-216",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.475616419381595,
+          25.28564604467097
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-224",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.475685422478136,
+          25.285688128497725
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-225",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.475726594662746,
+          25.285744695337044
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-231",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47571910106615,
+          25.285814074448226
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-208",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47538230584041,
+          25.285727368126814
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-219B",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47566412826856,
+          25.285516869781546
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-212A",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.475432354640304,
+          25.285653174489894
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-212",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47548203653656,
+          25.28562670268451
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-217",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.475557753285955,
+          25.285578753510805
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-218",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47561536763948,
+          25.28554453651499
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-219",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47566915905236,
+          25.285522783203547
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-219A",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47567184213611,
+          25.28551141123802
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-220",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47570034938241,
+          25.28554323090833
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-221",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47572656409824,
+          25.28558157414291
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-222",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47575432085898,
+          25.285622008813874
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-223",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.4757766804689,
+          25.285650591934996
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-226",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.4758054395794,
+          25.285688965051534
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-227",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47583473838142,
+          25.285725216793296
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-209A",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47537672973999,
+          25.285684957235418
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-213",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.475507863954164,
+          25.285609381544276
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-205",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47545904006844,
+          25.285823732314
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-206",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.475436303999686,
+          25.28579418063829
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-207",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47541001542169,
+          25.285760131959208
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-209",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47538586363899,
+          25.285696011183447
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m5-209B",
+        "building_id": "m5",
+        "floor": 2
+      },
+      "geometry": {
+        "coordinates": [
+          55.47537004664554,
+          25.285688334431185
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m4-102",
+        "building_id": "m4",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47505054286404,
+          25.28607448890112
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m4-105",
+        "building_id": "m4",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47523784949669,
+          25.285799318546964
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m4-103",
+        "building_id": "m4",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.4750022917697,
+          25.285944202309892
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m4-104",
+        "building_id": "m4",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.475068158801776,
+          25.28590239248298
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m4-106",
+        "building_id": "m4",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47530954290937,
+          25.285825876072238
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m4-107",
+        "building_id": "m4",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47538690627826,
+          25.28592799405186
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m4-109",
+        "building_id": "m4",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.475457996941884,
+          25.286021832119104
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m4-110",
+        "building_id": "m4",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.475440400859924,
+          25.2860644453189
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m4-111",
+        "building_id": "m4",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.475371045448924,
+          25.28610435174312
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m4-101",
+        "building_id": "m4",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47516397429027,
+          25.286224215602687
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "entrance",
+        "building_id": "m4",
+        "is_main": true
+      },
+      "geometry": {
+        "coordinates": [
+          55.475319743226265,
+          25.286141270074594
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m4-001",
+        "building_id": "m4",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47520639315337,
+          25.286203105599213
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m4-002",
+        "building_id": "m4",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47512718202569,
+          25.286179013045015
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m4-003",
+        "building_id": "m4",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47502987575308,
+          25.286050768276084
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m4-004",
+        "building_id": "m4",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.475015428329215,
+          25.285932985782296
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m4-005",
+        "building_id": "m4",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47510789037264,
+          25.285876746991278
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m4-006",
+        "building_id": "m4",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47523682749306,
+          25.285796189555143
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m4-007",
+        "building_id": "m4",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47531860732573,
+          25.285837625600323
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m4-008",
+        "building_id": "m4",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47538029252769,
+          25.285916420207343
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m4-009",
+        "building_id": "m4",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47543861718316,
+          25.28599480387041
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m4-010",
+        "building_id": "m4",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47542887733462,
+          25.286070800789744
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "connector",
+        "connector_type": "elevator",
+        "building_id": "m4",
+        "levels": [
+          0,
+          1
+        ]
+      },
+      "geometry": {
+        "coordinates": [
+          55.47507764876167,
+          25.286111972901566
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "path",
+        "path_type": "indoor",
+        "building_id": "m4",
+        "path_id": "m4-f0-corridor-main"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            55.47530386595665,
+            25.286121547576727
+          ],
+          [
+            55.47528681171812,
+            25.28609643743893
+          ],
+          [
+            55.475274738942005,
+            25.286078735829285
+          ],
+          [
+            55.47526266616589,
+            25.286061034219642
+          ],
+          [
+            55.475248309498596,
+            25.286039497480004
+          ],
+          [
+            55.4752339528313,
+            25.286017960740367
+          ],
+          [
+            55.47521894374417,
+            25.286000849520406
+          ],
+          [
+            55.47520393465703,
+            25.285983738300445
+          ],
+          [
+            55.47519251483163,
+            25.28596456212376
+          ],
+          [
+            55.475181095006235,
+            25.285945385947073
+          ],
+          [
+            55.475166412486246,
+            25.285925914933863
+          ],
+          [
+            55.47515172996626,
+            25.285906443920652
+          ]
+        ],
+        "type": "LineString"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "path",
+        "path_type": "indoor",
+        "building_id": "m4",
+        "path_id": "m4-f1-corridor-main"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            55.475347498094266,
+            25.285940666442926
+          ],
+          [
+            55.47533444382958,
+            25.28592415462218
+          ],
+          [
+            55.475287460743886,
+            25.285861614230598
+          ],
+          [
+            55.47526070684927,
+            25.285827394428722
+          ],
+          [
+            55.475102795532365,
+            25.28592356461172
+          ],
+          [
+            55.47502514238957,
+            25.285966636097996
+          ],
+          [
+            55.475000997783525,
+            25.28598079677738
+          ],
+          [
+            55.475062988540145,
+            25.2860569109084
+          ],
+          [
+            55.47509953138962,
+            25.28610174538872
+          ],
+          [
+            55.4751517353514,
+            25.286167829493692
+          ],
+          [
+            55.475173922304606,
+            25.286196151586083
+          ],
+          [
+            55.4753598962956,
+            25.286085814029576
+          ],
+          [
+            55.47540883517772,
+            25.286056312974253
+          ],
+          [
+            55.47542710556115,
+            25.28604628270716
+          ],
+          [
+            55.475403613310135,
+            25.286015012090488
+          ],
+          [
+            55.47534749371715,
+            25.285940671610263
+          ]
+        ],
+        "type": "LineString"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "path",
+        "path_type": "outdoor"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            55.4760002503713,
+            25.287064777896887
+          ],
+          [
+            55.476409053035496,
+            25.2868144981572
+          ],
+          [
+            55.47682087066576,
+            25.286553215020746
+          ],
+          [
+            55.477061288279344,
+            25.28640566343627
+          ],
+          [
+            55.47671538322035,
+            25.285930504228233
+          ],
+          [
+            55.47640262176037,
+            25.285502734754743
+          ],
+          [
+            55.47616824633391,
+            25.285645124302377
+          ],
+          [
+            55.47574773671326,
+            25.285899378564977
+          ],
+          [
+            55.47532731164918,
+            25.28615664513005
+          ]
+        ],
+        "type": "LineString"
+      }
+    },
+        {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-TOILET",
+        "building_id": "m8",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.475983160685956,
+          25.28732719318039
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-010",
+        "building_id": "m8",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47595082510381,
+          25.287288109000016
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-011",
+        "building_id": "m8",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47592615534387,
+          25.28725404909241
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-TOILET",
+        "building_id": "m8",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47595517745873,
+          25.287307865882596
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-110",
+        "building_id": "m8",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.475925983963975,
+          25.287268349497253
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-111",
+        "building_id": "m8",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47590223548579,
+          25.28723614023339
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-112",
+        "building_id": "m8",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47588371200149,
+          25.287191922512292
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-108",
+        "building_id": "m8",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47598980800129,
+          25.287352898775126
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-101",
+        "building_id": "m8",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.4762523493996,
+          25.287076576241944
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "connector",
+        "connector_type": "elevator",
+        "building_id": "m8",
+        "levels": [
+          0,
+          1
+        ]
+      },
+      "geometry": {
+        "coordinates": [
+          55.47628276656965,
+          25.287123647517774
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-102",
+        "building_id": "m8",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.4763055532712,
+          25.28715437920745
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-103",
+        "building_id": "m8",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47633013476235,
+          25.28718511622445
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-003",
+        "building_id": "m8",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.4762232502805,
+          25.287060076334583
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-004",
+        "building_id": "m8",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.4763254721822,
+          25.287199981142706
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-002",
+        "building_id": "m8",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.476196078509986,
+          25.287020592498124
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-012",
+        "building_id": "m8",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.4759504306287,
+          25.28715515301198
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-001",
+        "building_id": "m8",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47613216254234,
+          25.287044081199
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-005",
+        "building_id": "m8",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.476277118890266,
+          25.287256609834415
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-007",
+        "building_id": "m8",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47611010106934,
+          25.287358532332874
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-008",
+        "building_id": "m8",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.4760273670685,
+          25.28738578924107
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-009",
+        "building_id": "m8",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47600661998925,
+          25.28735841252052
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-106",
+        "building_id": "m8",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47608331763655,
+          25.287374371598716
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-107",
+        "building_id": "m8",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47602097787893,
+          25.287391818264737
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-114",
+        "building_id": "m8",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.475931475576175,
+          25.287147243022744
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-115",
+        "building_id": "m8",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.475963104345425,
+          25.287127926959613
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-116",
+        "building_id": "m8",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.475990360692066,
+          25.28711201258274
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-117",
+        "building_id": "m8",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47603387443007,
+          25.28708370051153
+        ],
+        "type": "Point"
+      },
+      "id": 27
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-121",
+        "building_id": "m8",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47622364988297,
+          25.287039078192933
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-104",
+        "building_id": "m8",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.476281951036384,
+          25.287255056271732
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-105",
+        "building_id": "m8",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47621393426934,
+          25.28729519054484
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-113",
+        "building_id": "m8",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47590191593966,
+          25.287166450780916
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-118",
+        "building_id": "m8",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47608273491474,
+          25.287057131205188
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-119",
+        "building_id": "m8",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47611508994149,
+          25.287038105346355
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m8-120",
+        "building_id": "m8",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47615028150511,
+          25.28701754548706
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "entrance",
+        "building_id": "m8",
+        "is_main": true
+      },
+      "geometry": {
+        "coordinates": [
+          55.47601509269262,
+          25.287088807731976
+        ],
+        "type": "Point"
+      },
+      "id": 35
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "path",
+        "path_type": "indoor",
+        "building_id": "m8",
+        "path_id": "m8-f0-corridor-main"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            55.476037950018934,
+            25.287123748425458
+          ],
+          [
+            55.476057341448325,
+            25.28714818242834
+          ],
+          [
+            55.476071903129224,
+            25.287167688489475
+          ],
+          [
+            55.476093559471366,
+            25.287194376054686
+          ],
+          [
+            55.47611335426831,
+            25.28722214834245
+          ],
+          [
+            55.47613607583952,
+            25.287249406298145
+          ],
+          [
+            55.47615846647946,
+            25.287278048196228
+          ],
+          [
+            55.47617046332658,
+            25.287294879874764
+          ]
+        ],
+        "type": "LineString"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "path",
+        "path_type": "indoor",
+        "building_id": "m8",
+        "path_id": "m8-f1-corridor-main"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            55.475986407225776,
+            25.287281104878858
+          ],
+          [
+            55.476014572178826,
+            25.287319594163193
+          ],
+          [
+            55.47603622428079,
+            25.287349972237607
+          ],
+          [
+            55.47605169664186,
+            25.28737270646151
+          ],
+          [
+            55.47609806690389,
+            25.28734436349177
+          ],
+          [
+            55.4762033964283,
+            25.287279680429094
+          ],
+          [
+            55.476273692707,
+            25.287238718599383
+          ],
+          [
+            55.4763076233026,
+            25.287219608604786
+          ],
+          [
+            55.47627494415272,
+            25.28717581221207
+          ],
+          [
+            55.47624877785509,
+            25.287140127015775
+          ],
+          [
+            55.476213284497675,
+            25.287091355843643
+          ],
+          [
+            55.476176608038315,
+            25.28704195113086
+          ],
+          [
+            55.47614127612297,
+            25.287063200626406
+          ],
+          [
+            55.47609438897541,
+            25.287091844855908
+          ],
+          [
+            55.47603786917705,
+            25.28712457498979
+          ],
+          [
+            55.47596403515945,
+            25.287172889984717
+          ],
+          [
+            55.475922684407834,
+            25.287196985192935
+          ],
+          [
+            55.475952216239904,
+            25.28723533948036
+          ],
+          [
+            55.47597220279556,
+            25.287263380798848
+          ],
+          [
+            55.47598689404393,
+            25.287281939984027
+          ]
+        ],
+        "type": "LineString"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m10-101",
+        "building_id": "m10",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47713870037202,
+          25.286642887357814
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m10-107",
+        "building_id": "m10",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.476729960271996,
+          25.286732510565997
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m10-001",
+        "building_id": "m10",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.477004493492075,
+          25.286501553649416
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m10-109",
+        "building_id": "m10",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.476861135485166,
+          25.2865865637375
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m10-110",
+        "building_id": "m10",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.476984681894265,
+          25.286511409107533
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "entrance",
+        "building_id": "m10",
+        "is_main": true
+      },
+      "geometry": {
+        "coordinates": [
+          55.47685118769974,
+          25.28659210805384
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m10-002",
+        "building_id": "m10",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47706224586997,
+          25.286537938737993
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m10-004",
+        "building_id": "m10",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47716353190066,
+          25.286675026598758
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m10-005",
+        "building_id": "m10",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47712333578215,
+          25.286747702024144
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m10-006",
+        "building_id": "m10",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47701330459154,
+          25.286815253072092
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m10-007",
+        "building_id": "m10",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47690958354181,
+          25.286878660604188
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m10-008",
+        "building_id": "m10",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.476838074080064,
+          25.286879740629587
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m10-009",
+        "building_id": "m10",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47678371080576,
+          25.286805797338815
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m10-010",
+        "building_id": "m10",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.476734855576495,
+          25.286738272152505
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m10-011",
+        "building_id": "m10",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47674847347511,
+          25.28665700210196
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "connector",
+        "connector_type": "elevator",
+        "building_id": "m10",
+        "levels": [
+          0,
+          1
+        ]
+      },
+      "geometry": {
+        "coordinates": [
+          55.477106301454086,
+          25.286599090037768
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "path",
+        "path_type": "indoor",
+        "building_id": "m10",
+        "path_id": "m10-f0-corridor-main"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            55.47686101933351,
+            25.28660582854741
+          ],
+          [
+            55.47688765741333,
+            25.28664135989338
+          ],
+          [
+            55.47693827387181,
+            25.286706848636754
+          ],
+          [
+            55.47699467362719,
+            25.286783214862226
+          ]
+        ],
+        "type": "LineString"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m10-102",
+        "building_id": "m10",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47714094638346,
+          25.286735145783297
+        ],
+        "type": "Point"
+      },
+      "id": 18
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m10-103",
+        "building_id": "m10",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47707503777434,
+          25.286776257798635
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m10-104",
+        "building_id": "m10",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47695569658464,
+          25.286848693950873
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m10-105",
+        "building_id": "m10",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47683329768125,
+          25.286874043183857
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m10-106",
+        "building_id": "m10",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47677945679763,
+          25.286800580863172
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m10-108",
+        "building_id": "m10",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47675720352055,
+          25.2866507433732
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "path",
+        "path_type": "indoor",
+        "building_id": "m10",
+        "path_id": "m10-f1-corridor-main"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            55.47682364453371,
+            25.28678197955422
+          ],
+          [
+            55.47688383191414,
+            25.28686158774657
+          ],
+          [
+            55.47700252703308,
+            25.286791177018387
+          ],
+          [
+            55.47713016189144,
+            25.286714933757054
+          ],
+          [
+            55.47706609980443,
+            25.286626987860785
+          ],
+          [
+            55.47702215789866,
+            25.28656533663623
+          ],
+          [
+            55.47699924533305,
+            25.28653318991418
+          ],
+          [
+            55.476865419766966,
+            25.28661428717139
+          ],
+          [
+            55.476760502256184,
+            25.28667791623434
+          ],
+          [
+            55.47674905518866,
+            25.286684658583454
+          ],
+          [
+            55.47677740817619,
+            25.286722911916115
+          ],
+          [
+            55.47682395840536,
+            25.28678241991902
+          ]
+        ],
+        "type": "LineString"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "entrance",
+        "building_id": "m6",
+        "is_main": true
+      },
+      "geometry": {
+        "coordinates": [
+          55.47614603121221,
+          25.2856208768911
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m6-001",
+        "building_id": "m6",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.476028493982454,
+          25.285688714089062
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m6-002",
+        "building_id": "m6",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47597208802662,
+          25.28569713112057
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "connector",
+        "connector_type": "elevator",
+        "building_id": "m6",
+        "levels": [
+          0,
+          1
+        ]
+      },
+      "geometry": {
+        "coordinates": [
+          55.475913612740214,
+          25.285618980071263
+        ],
+        "type": "Point"
+      },
+      "id": 4
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m6-004",
+        "building_id": "m6",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47583791630075,
+          25.285514810320578
+        ],
+        "type": "Point"
+      },
+      "id": 5
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "New Rooms",
+        "building_id": "m6",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47586358808141,
+          25.28541258665031
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m6-006",
+        "building_id": "m6",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47603483119477,
+          25.285312027881147
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m6-008",
+        "building_id": "m6",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47612660412628,
+          25.285302954442912
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m6-008",
+        "building_id": "m6",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47615606955989,
+          25.285340695177098
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m6-009",
+        "building_id": "m6",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.47618981044488,
+          25.285389102119154
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m6-010",
+        "building_id": "m6",
+        "floor": 0
+      },
+      "geometry": {
+        "coordinates": [
+          55.476266979735556,
+          25.285540575189657
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m6-111",
+        "building_id": "m6",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47616270854783,
+          25.28560590281124
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m6-109",
+        "building_id": "m6",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47624947405211,
+          25.285545036013474
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m6-108",
+        "building_id": "m6",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47626928202672,
+          25.28550085292632
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m6-107",
+        "building_id": "m6",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47621670266341,
+          25.285428415375478
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m6-106",
+        "building_id": "m6",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47616753912001,
+          25.28536343599778
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m6-105",
+        "building_id": "m6",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47611848528476,
+          25.285305601695597
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m6-104",
+        "building_id": "m6",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47608417830071,
+          25.28529121921015
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m6-104A",
+        "building_id": "m6",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47608417830071,
+          25.28529121921015
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m6-104B",
+        "building_id": "m6",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.47608417830071,
+          25.28529121921015
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m6-103",
+        "building_id": "m6",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.475955742384826,
+          25.285359368374614
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m6-102",
+        "building_id": "m6",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.475839052967416,
+          25.285430152977526
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "room",
+        "room_id": "m6-101",
+        "building_id": "m6",
+        "floor": 1
+      },
+      "geometry": {
+        "coordinates": [
+          55.475841716812255,
+          25.28551782702148
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "path",
+        "path_type": "indoor",
+        "building_id": "m6",
+        "path_id": "m6-f0-corridor-main"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            55.4761353121427,
+            25.285599848435083
+          ],
+          [
+            55.47609878276103,
+            25.285550939082583
+          ],
+          [
+            55.476070995795084,
+            25.285514295574387
+          ],
+          [
+            55.47603180567879,
+            25.28546165309662
+          ],
+          [
+            55.47599975895747,
+            25.285423717817906
+          ],
+          [
+            55.47597674295332,
+            25.285392596872256
+          ]
+        ],
+        "type": "LineString"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "path",
+        "path_type": "indoor",
+        "building_id": "m6",
+        "path_id": "m6-f1-corridor-main"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            55.47617436931333,
+            25.285445001184797
+          ],
+          [
+            55.47614464252271,
+            25.285407978422185
+          ],
+          [
+            55.476106002912445,
+            25.285357279483875
+          ],
+          [
+            55.476081296086704,
+            25.285322615037757
+          ],
+          [
+            55.47604156927932,
+            25.285346519112395
+          ],
+          [
+            55.475972561798415,
+            25.285386730583795
+          ],
+          [
+            55.47586833626738,
+            25.285448973582234
+          ],
+          [
+            55.47585300127267,
+            25.28545790945799
+          ],
+          [
+            55.475877537695794,
+            25.285491163581128
+          ],
+          [
+            55.47594857803395,
+            25.285593177629707
+          ],
+          [
+            55.4759977426836,
+            25.285665670609887
+          ],
+          [
+            55.47612656972822,
+            25.285587582579723
+          ],
+          [
+            55.476235133613955,
+            25.285522056855342
+          ],
+          [
+            55.47617457901549,
+            25.285444124198648
+          ]
+        ],
+        "type": "LineString"
+      }
+    }
+  ]
+}

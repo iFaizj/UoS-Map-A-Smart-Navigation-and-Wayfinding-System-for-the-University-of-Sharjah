@@ -1,0 +1,36 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+    {
+      "type": "Feature",
+      "properties": { "type": "building", "building_id": "m5", "name": "computing informatic and communication" },
+      "geometry": {
+        "coordinates": [ [ [ 55.47567756579036, 25.285495892502624 ] ] ], "type": "Polygon" }
+    },
+    {
+      "type": "Feature",
+      "properties": { "type": "path", "path_type": "outdoor" },
+      "geometry": { "coordinates": [ [ 55.4760002503713, 25.287064777896887 ] ], "type": "LineString" }
+    },
+    {
+      "type": "Feature",
+      "properties": { "type": "connector", "connector_type": "elevator", "building_id": "m5", "levels": [ 0, 1, 2 ] },
+      "geometry": { "coordinates": [ 55.475491682743865, 25.285864774635755 ], "type": "Point" }
+    },
+    {
+      "type": "Feature",
+      "properties": { "type": "entrance", "building_id": "m5", "is_main": true },
+      "geometry": { "coordinates": [ 55.475735686180485, 25.28589196932238 ], "type": "Point" }
+    },
+    {
+      "type": "Feature",
+      "properties": { "type": "room", "room_id": "m5-212", "building_id": "m5", "floor": 2 },
+      "geometry": { "coordinates": [ 55.475839052967416, 25.285430152977526 ], "type": "Point" }
+    },
+    {
+      "type": "Feature",
+      "properties": { "type": "path", "path_type": "indoor", "building_id": "m5", "path_id": "m5-f0-corridor-main" },
+      "geometry": { "coordinates": [ [55.47617457901549, 25.285444124198648] ], "type": "LineString" }
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UoS-Map - University of Sharjah Navigation</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="./css/style.css">
+    
+</head>
+<body data-theme="light">
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <img src="./img/UoS-Map-Logo.png" alt="UoS Map Logo" class="logo-img">
+                    </div>
+                    <span data-en="UoS-Map" data-ar="خريطة جامعة الشارقة">UoS-Map</span>
+                </div>
+                <div class="header-actions">
+                    <button class="btn-icon" onclick="toggleLanguage()">
+                        <span id="langToggle">عربي</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <!-- Home Page -->
+            <div class="page active" id="home-page">
+                <div class="quick-actions">
+                    <a href="#" class="action-card" onclick="showPage('map-page'); return false;">
+                        <div class="action-icon">
+                            <img src="./img/Interactive-Map-Logo.png" class="action-img" alt="Map Icon">
+                        </div>
+                        <div class="action-title" data-en="Interactive Map" data-ar="الخريطة التفاعلية">Interactive Map</div>
+                        <div class="action-subtitle" data-en="Navigate the campus" data-ar="التنقل في الحرم الجامعي">Navigate the campus</div>
+                    </a>
+                    <a href="#" class="action-card" onclick="showPage('search-page'); return false;">
+                        <div class="action-icon">
+                            <img src="./img/Search-Logo.png" class="action-img" alt="Search Icon">
+                        </div>
+                        <div class="action-title" data-en="Search" data-ar="البحث">Search</div>
+                        <div class="action-subtitle" data-en="Find buildings & rooms" data-ar="العثور على المباني والغرف">Find buildings & rooms</div>
+                    </a>
+                    <a href="#" class="action-card" onclick="showQuickRoute('Engineering', 'Library'); return false;">
+                        <div class="action-icon">
+                            <img src="./img/Quick-Route-Logo.png" class="action-img" alt="Route Icon">
+                        </div>
+                        <div class="action-title" data-en="Quick Route" data-ar="مسار سريع">Quick Route</div>
+                        <div class="action-subtitle" data-en="Popular destinations" data-ar="الوجهات الشائعة">Popular destinations</div>
+                    </a>
+                    <a href="#" class="action-card" onclick="alert('QR scanning Not Available Only Prototype!'); return false;">
+                        <div class="action-icon">
+                            <img src="./img/Scan-QR-Logo.png" class="action-img" alt="QR Icon">
+                        </div>
+                        <div class="action-title" data-en="Scan QR" data-ar="مسح الرمز">Scan QR</div>
+                        <div class="action-subtitle" data-en="Location codes" data-ar="رموز الموقع">Location codes</div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Search Page -->
+            <div class="page" id="search-page">
+                <div style="padding: 1rem;">
+                    <input type="text" id="search-input" class="control-input" placeholder="Search buildings, rooms..." style="width: 100%; margin-bottom: 1rem;" oninput="performSearch(this.value)">
+                    <div id="search-results-container" style="background: var(--surface-color); border-radius: var(--border-radius); max-height: 60vh; overflow-y: auto;">
+                        <div class="action-subtitle" style="text-align: center; padding: 2rem; color: var(--text-secondary);">
+                            Start typing to search for locations
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map Page with Navigation -->
+            <div class="page" id="map-page">
+                <div id="map-controls">
+                    <div class="control-row">
+                        <div style="flex: 1; position: relative;">
+                            <input type="text" id="fromRoom" class="control-input" placeholder="From: Type or select..." oninput="handleRoomInput('from', this.value)">
+                            <div id="from-autocomplete" class="autocomplete-dropdown"></div>
+                        </div>
+                        <div style="flex: 1; position: relative;">
+                            <input type="text" id="toRoom" class="control-input" placeholder="To: Type or select..." oninput="handleRoomInput('to', this.value)">
+                            <div id="to-autocomplete" class="autocomplete-dropdown"></div>
+                        </div>
+                    </div>
+                    <div class="control-row">
+                        <select id="floorFilter" class="control-select" onchange="filterFloor()">
+                            <option value="all">All Floors</option>
+                            <option value="0">Ground Floor</option>
+                            <option value="1">Floor 1</option>
+                            <option value="2">Floor 2</option>
+                            <option value="3">Floor 3</option>
+                        </select>
+                        <button class="control-btn" onclick="showPath()">🗺️ Show Route</button>
+                        <button class="control-btn secondary" onclick="clearPath()">✖️ Clear</button>
+                    </div>
+                </div>
+
+                <button id="panel-toggle" onclick="togglePanel()">☰</button>
+
+                <div id="selector-panel" class="hidden">
+                    <div id="panel-header">
+                        <span>🏫 Campus Navigator</span>
+                        <span style="font-size: 0.85rem; opacity: 0.9;">Select Rooms</span>
+                    </div>
+                    <div id="building-tabs"></div>
+                    <div id="floor-selector"></div>
+                    <div id="rooms-list"></div>
+                </div>
+
+                <div id="route-info">
+                    <div>
+                        <div class="info-label">Distance</div>
+                        <div class="info-value" id="distance-value">--</div>
+                    </div>
+                    <div class="info-divider"></div>
+                    <div>
+                        <div class="info-label">Est. Time</div>
+                        <div class="info-value" id="time-value">--</div>
+                    </div>
+                </div>
+
+                <div id="map"></div>
+            </div>
+        </main>
+
+        <nav class="bottom-nav">
+            <a href="#" class="nav-item active" onclick="showPage('home-page'); return false;">
+                <div class="nav-icon">
+                    <img src="./img/Home-Logo.png" class="nav-img" alt="Home">
+                </div>
+                <div class="nav-label" data-en="Home" data-ar="الرئيسية">Home</div>
+            </a>
+            <a href="#" class="nav-item" onclick="showPage('search-page'); return false;">
+                <div class="nav-icon">
+                    <img src="./img/Search-Logo.png" class="nav-img" alt="Search">
+                </div>
+                <div class="nav-label" data-en="Search" data-ar="البحث">Search</div>
+            </a>
+            <a href="#" class="nav-item" onclick="showPage('map-page'); return false;">
+                <div class="nav-icon">
+                    <img src="./img/Interactive-Map-Logo.png" class="nav-img" alt="Map">
+                </div>
+                <div class="nav-label" data-en="Map" data-ar="الخريطة">Map</div>
+            </a>
+        </nav>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="./js/app.js"></script>
+</body>
+</html>
